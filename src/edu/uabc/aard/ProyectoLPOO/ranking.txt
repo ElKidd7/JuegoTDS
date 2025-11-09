@@ -1,0 +1,6 @@
+
+luis,3
+carlos,2
+jose,6
+juan,6
+Axel,0
